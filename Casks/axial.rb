@@ -1,8 +1,8 @@
 cask "axial" do
-  version "0.1.0"
-  sha256 "a4ae851d8a58d7d6d16e4ed6bb8dc54aeb6827014d402e09f44564bdb384d778"
+  version "0.2.0"
+  sha256 "f3dab047a993b18ee5a660f72fec59d66beb71d32debf76b510d7d7a7369c980"
 
-  url "https://github.com/consi/axial/releases/download/v0.1.0/Axial-0.1.0-universal.pkg"
+  url "https://github.com/consi/axial/releases/download/v0.2.0/Axial-0.2.0-universal.pkg"
   name "Axial"
   desc "Native SpaceMouse and SpaceExplorer driver"
   homepage "https://github.com/consi/axial"
@@ -34,6 +34,7 @@ cask "axial" do
   end
 
   uninstall quit:    "pro.jest.Axial",
+            script:  { executable: "/Applications/Axial.app/Contents/Library/Helpers/axial-web-setup", args: ["--uninstall"], sudo: true },
             pkgutil: "pro.jest.installer.Runtime"
 
   caveats <<~EOS
@@ -41,6 +42,7 @@ cask "axial" do
     This installer requires administrator access. Binaries are ad-hoc signed; the package is not notarized.
     macOS may require approval in Privacy & Security before Axial can run.
     Open /Applications/Axial.app after installation and grant Accessibility access for shortcuts.
+    For web navigation, approve Set Up in Axial's Service & diagnostics pane.
     Disable Start at login and quit Axial before uninstalling. Saved profiles are retained.
   EOS
 end
