@@ -1,8 +1,8 @@
 cask "axial" do
-  version "0.2.0"
-  sha256 "f3dab047a993b18ee5a660f72fec59d66beb71d32debf76b510d7d7a7369c980"
+  version "0.2.1"
+  sha256 "ecce6147925428b0d821a2f66f6c776b4bbc476571366bd3a1de19f8703e9301"
 
-  url "https://github.com/consi/axial/releases/download/v0.2.0/Axial-0.2.0-universal.pkg"
+  url "https://github.com/consi/axial/releases/download/v0.2.1/Axial-0.2.1-universal.pkg"
   name "Axial"
   desc "Native SpaceMouse and SpaceExplorer driver"
   homepage "https://github.com/consi/axial"
