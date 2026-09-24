@@ -1,8 +1,8 @@
 cask "axial" do
-  version "0.2.2"
-  sha256 "615b324a157197c5ed60e8faae3af65fb9f84f5b5c3308b89c2704b1e071d6ed"
+  version "0.2.3"
+  sha256 "183e066d75ce8a6853958fc281bc01eec3ece2ac5e26cf8e6aac9c394ad07056"
 
-  url "https://github.com/consi/axial/releases/download/v0.2.2/Axial-0.2.2-universal.pkg"
+  url "https://github.com/consi/axial/releases/download/v0.2.3/Axial-0.2.3-universal.pkg"
   name "Axial"
   desc "Native SpaceMouse and SpaceExplorer driver"
   homepage "https://github.com/consi/axial"
@@ -638,7 +638,7 @@ cask "axial" do
   # Zap runs after package removal, so use the helper from the cached package.
   zap script: { executable: "/bin/bash", args: ["-c", <<~'SHELL', "axial-zap", "#{staged_path}/Axial-#{version}-universal.pkg"], sudo: true }
     set -euo pipefail
-    [[ $(/usr/bin/shasum -a 256 "$1" | /usr/bin/awk '{print $1}') == '615b324a157197c5ed60e8faae3af65fb9f84f5b5c3308b89c2704b1e071d6ed' ]]
+    [[ $(/usr/bin/shasum -a 256 "$1" | /usr/bin/awk '{print $1}') == '183e066d75ce8a6853958fc281bc01eec3ece2ac5e26cf8e6aac9c394ad07056' ]]
     temporary=$(/usr/bin/mktemp -d)
     trap '/bin/rm -rf "$temporary"' EXIT
     /usr/sbin/pkgutil --expand-full "$1" "$temporary/package"
